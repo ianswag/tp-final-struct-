@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1781991567 source:c:\users\gc\onedrive\documentos\github\proyecto-final-progra1\proyecto final progra1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1782077711 source:c:\users\gc\onedrive\escritorio\proyecto final progra1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
